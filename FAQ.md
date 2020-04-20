@@ -1,17 +1,16 @@
-- How do I use the API to code a delayed replication?
-- How do I use the API to code a delayed replication?
-- What version of Tables B and D do I have? Where can I get the latest?
-- Can you make a Red Hat (Centos, Suse...) package?
-- Is there a preferred Linux distribution for libecbufr?
-- How can I download a tarball (tar.gz) of libecbufr?
-- How do I create a BUFR message with random values?
-- Is libecbufr thread-safe?
-- What development packages do I need to compile libECBUFR from source?
-- How do we contact the libECBUFR team?
-- Is there documentation for libECBUFR?
-- Running libECBUFR experimentally under Microsoft Windows (R)
-- How do I install libecbufr?
-- How do I get the BUFR decoding/encoding utilities to work?
+- [How do I use the API to code a delayed replication?](#how-do-i-use-the-api-to-code-a-delayed-replication)
+- [What version of Tables B and D do I have? Where can I get the latest?](#what-version-of-tables-b-and-d-do-i-have-where-can-i-get-the-latest)
+- [Can you make a Red Hat (Centos, Suse...) package?](#can-you-make-a-red-hat-centos-suse-package)
+- [Is there a preferred Linux distribution for libecbufr?](#is-there-a-preferred-linux-distribution-for-libecbufr)
+- [How can I download a tarball (tar.gz) of libecbufr?](#how-can-i-download-a-tarball-targz-of-libecbufr)
+- [How do I create a BUFR message with random values?](#how-do-i-create-a-bufr-message-with-random-values)
+- [Is libecbufr thread-safe?](#is-libecbufr-thread-safe)
+- [What development packages do I need to compile libECBUFR from source?](#what-development-packages-do-i-need-to-compile-libecbufr-from-source)
+- [How do we contact the libECBUFR team?](#how-do-we-contact-the-libecbufr-team)
+- [Is there documentation for libECBUFR?](#is-there-documentation-for-libecbufr)
+- [Running libECBUFR experimentally under Microsoft Windows (R)](#running-libecbufr-experimentally-under-microsoft-windows-r)
+- [How do I install libecbufr?](#how-do-i-install-libecbufr)
+- [How do I get the BUFR decoding/encoding utilities to work?](#how-do-i-get-the-bufr-decodingencoding-utilities-to-work)
 
 ## How do I use the API to code a delayed replication?
 The following link shows how to do it in C:
